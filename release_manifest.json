@@ -1,24 +1,51 @@
 {
-  "version": "v0.83",
-  "title": "wheel. v0.83: Huge Carving Feel Upgrade, Lush Tahoe Forests, Moab Polish & Redesigned Menus",
-  "published_utc": "2026-11-27T05:49:32Z",
+  "version": "v0.84",
+  "title": "wheel. v0.84: macOS Support, Ultrawide & HDR, Overhauled Audio, Brighter Lighting, Rebuilt Moab Canyon & Natural World Boundaries",
+  "published_utc": "2026-11-28T23:34:58Z",
   "installer_url": "https://github.com/play-wheel/wheel-releases/releases/latest/download/wheel_installer.exe",
-  "installer_sha256": "42fe5349c63b2b8ccc1bed67f87e03d5da9cb7722b68f2d1e074f9385ad588cb",
+  "installer_sha256": "abc58bd474231ae8de9f17fe2e1ee45f9c9074a6211ec8dc75e5c6e39f9a57ec",
   "installer_bytes": 294912,
   "core_archive": "wheel_win64.zip",
-  "core_archive_sha256": "cefaaccce99abbcb492fb6bd892f1dba54e4a02994eb64278d5c98e2e8779a87",
-  "core_archive_bytes": 933660278,
-  "core_pck_sha256": "fd5e6f4f8f20f7a93e6c70da557f011b73a6073fec56768eaf64e07b44dfbede",
-  "core_pck_bytes": 1307288440,
+  "core_archive_sha256": "f82fc0a6976faf5b8fa0405d27f1f32b6bfe28238d7d5207537e572594c2993a",
+  "core_archive_bytes": 1515929289,
+  "core_pck_sha256": "1af35b1bf5bf5ce0eb26b2af66ac377a5a8d7c7282c1b78baebfd2d773261978",
+  "core_pck_bytes": 2110416660,
   "exe_sha256": "132a65e6bf3beaf8de74a6da654d8ce53bb304df778f518ad5944b98fde38675",
   "exe_bytes": 105588224,
   "chunks": [
     {
-      "name": "wheel_v0_83.part001",
-      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_83.part001",
-      "bytes": 933660278,
-      "sha256": "cefaaccce99abbcb492fb6bd892f1dba54e4a02994eb64278d5c98e2e8779a87"
+      "name": "wheel_v0_84.part001",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_84.part001",
+      "bytes": 996147200,
+      "sha256": "28dd4cecc79d5a0dc2a8319c0a59896f86cd0175d33f6fdf8f5d29da82bc3240"
+    },
+    {
+      "name": "wheel_v0_84.part002",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_84.part002",
+      "bytes": 519782089,
+      "sha256": "a30e683cd114883b04d99f184a749ee29f32bb9bf147afaf626940b4c914481b"
     }
   ],
-  "map_packs": []
+  "map_packs": [],
+  "macos_installer_url": "https://github.com/play-wheel/wheel-releases/releases/latest/download/wheel_macos_installer.command",
+  "macos_installer_sha256": "83887223833cf541dbf044dfb5629187dce84480d642633774e919d8eee59496",
+  "macos_installer_bytes": 6306,
+  "macos_archive": "wheel_macos_universal.zip",
+  "macos_archive_sha256": "91f3f4685a92506dcd473c3509843613b8171b8115c9432ae5d2b2801f405dd1",
+  "macos_archive_bytes": 1536281779,
+  "macos_architecture": "universal (arm64 + x86_64)",
+  "macos_chunks": [
+    {
+      "name": "wheel_macos_v0_84.part001",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_84.part001",
+      "bytes": 996147200,
+      "sha256": "3835d84a902f0c922d5d4c5caf2e67a3d0913ed976135794472e2eb5e8d87992"
+    },
+    {
+      "name": "wheel_macos_v0_84.part002",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_84.part002",
+      "bytes": 540134579,
+      "sha256": "20ddf0aa8b1c7f15dd3b073ce5ac069f97a13d0b174351c5d5b5927977b7bfa9"
+    }
+  ]
 }
