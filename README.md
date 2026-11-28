@@ -1,17 +1,29 @@
 # wheel. - Playtest Download & Guide
 
-**wheel.** is a physics-driven backcountry singletrack riding game set in Lake Tahoe, built around surfing dirt, reading natural mountain terrain, and finding downhill flow from alpine timber down to granite slabs and the shoreline.
+**wheel.** is a physics-driven backcountry singletrack riding game set in Lake Tahoe and Moab Slickrock, built around surfing dirt and sandstone, reading natural mountain terrain, and finding downhill flow from alpine timber down to granite slabs and the shoreline.
 
 ---
 
 ## Download & Install (Windows 10 / 11)
 
-### **[⬇ Download `wheel_installer.exe` (Playtest Installer & Auto-Updater)](https://github.com/play-wheel/wheel-releases/releases/latest/download/wheel_installer.exe)**
+### **[⬇ Download `wheel_installer.exe` (Windows Installer & Auto-Updater)](https://github.com/play-wheel/wheel-releases/releases/latest/download/wheel_installer.exe)**
 
 1. **Run `wheel_installer.exe`:** Download the lightweight installer above (`~285 KB`) and open it.
    - *Windows SmartScreen tip:* Because this is an independent playtest build, Windows may show *"Windows protected your PC"*. Click **More info** -> **Run anyway**.
 2. **Click Install:** The installer streams and verifies the latest game build automatically and creates a **`wheel.`** shortcut on your Desktop and Start Menu (`%LocalAppData%\Programs\wheel` - no administrator rights required).
 3. **Automatic Updates:** Whenever you launch **`wheel.`** from your Desktop shortcut, it automatically checks for new playtest releases and updates in one click.
+
+---
+
+## Download & Install (macOS - Apple Silicon & Intel Universal)
+
+### **[⬇ Download `wheel_macos_installer.command` (macOS Universal Installer & Updater)](https://github.com/play-wheel/wheel-releases/releases/latest/download/wheel_macos_installer.command)**
+
+- **One-Command Terminal Install / Update (Fastest):** Open **Terminal** and paste:
+  ```bash
+  curl -fsSL https://github.com/play-wheel/wheel-releases/releases/latest/download/wheel_macos_installer.command | bash
+  ```
+- **Or via Finder:** Download `wheel_macos_installer.command` above, right-click -> **Open** (or run `chmod +x ~/Downloads/wheel_macos_installer.command && ~/Downloads/wheel_macos_installer.command`). It streams, SHA-256-verifies, and installs **`wheel.app`** into `~/Applications/wheel.app` (clearing Gatekeeper quarantine automatically, no administrator password required).
 
 - **[View Latest Patch Notes & Release History](https://github.com/play-wheel/wheel-releases/releases)**
 
@@ -20,29 +32,28 @@
 ## Quick Playtest Tips
 
 - **Controller Strongly Recommended:** Analog stick steering and triggers give full control over lean, carving, and speed scrubbing (Keyboard + Mouse is also supported).
-- **In-Game Menu (`Esc` or `Start`):** Switch riders, board colorways, camera framing, time of day (Morning, Noon, Golden Hour, Sunset, Night), and graphics presets (`Low` through `Ultra`).
+- **In-Game Menu (`Esc` or `Start`):** Switch trails (Lake Tahoe & Moab Slickrock), riders, board builds, camera framing, time of day, HDR display output, and graphics presets (`Low` through `Ultra`).
 - **Drop Playtest Pins (`F9`):** Spot something cool or weird on the trail? Press **`F9`** anytime during a ride to drop a spatial playtest note at your exact trail coordinates.
 
 ---
 
-## System Requirements (Windows)
+## System Requirements (Windows & macOS)
 
-| Component | Minimum (`1080p @ 60 FPS`) | Recommended (`1440p / 4K @ 60-144+ FPS`) |
+| Component | Windows Minimum / Recommended | macOS Minimum / Recommended |
 | :--- | :--- | :--- |
-| **OS** | Windows 10 64-bit (21H2 or newer) | Windows 11 64-bit (23H2 / 24H2 or newer) |
-| **CPU** | 4-Core / 8-Thread (`Core i5-10400` / `Ryzen 5 3600`) | 8-Core / 16-Thread (`Ryzen 7 5800X3D` / `Core i7-13700K`+) |
-| **Memory** | `12 GB` RAM | `16 GB+` Dual-Channel RAM |
-| **GPU** | `6 GB` VRAM (`GTX 1660 Super` / `RTX 3050` / `RX 6600`) | `10-16 GB+` VRAM (`RTX 3070` / `RTX 4070 Ti` / `RX 7800 XT`+) |
-| **Graphics API** | **Direct3D 12** (with automatic **Vulkan 1.2+** fallback) | **Direct3D 12** (Shader Model `6.0`+) |
-| **Storage** | `4 GB` SSD space | `4 GB` NVMe SSD space |
-| **Input** | Gamepad recommended (or Keyboard) | Controller with Analog Triggers |
+| **OS** | Windows 10 64-bit / Windows 11 (23H2+) | macOS 12 Monterey+ / macOS 14 Sonoma+ |
+| **CPU / SoC** | `Core i5-10400` / `Ryzen 5 3600` (Rec: `5800X3D` / `i7-13700K`+) | Apple Silicon **`M1`** (Rec: **`M2 Pro` / `M3` / `M4`**+) or Intel Core i7 |
+| **Memory** | `12 GB` RAM (`16 GB+` recommended) | `16 GB` Unified Memory (`18-24 GB+` recommended for Ultra) |
+| **GPU / API** | `6 GB+` VRAM (`GTX 1660S` / `RTX 3070`+) - **Direct3D 12** / **Vulkan** | Apple Family GPU - Native **Metal** Forward+ (XDR / HDR supported) |
+| **Displays** | `16:9`, `21:9` & `32:9` Ultrawide, SDR & HDR10 | Retina, Liquid Retina XDR (EDR/HDR), `16:9` / `21:9` / `32:9` |
+| **Storage** | `4 GB` SSD space | `4 GB` SSD space |
 
 ---
 
 ## Troubleshooting
 
-- **Vulkan Compatibility Mode:** `wheel.` runs on **Direct3D 12** by default and automatically falls back to **Vulkan** if D3D12 startup fails. You can also launch **`wheel. (Vulkan Compatibility)`** directly from your Windows Start Menu (`PlayWheel` folder).
-- **Startup & Crash Logs:** Engine and launcher logs are saved automatically to `%LocalAppData%\Programs\wheel\logs\wheel.log` (and `%APPDATA%\Godot\app_userdata\wheel.\logs\godot.log`). You can also run `wheel.console.exe` in `%LocalAppData%\Programs\wheel` for live console output.
-- **Repairing Game Files:** Open **`wheel. Updater`** from the Start Menu (or re-run `wheel_installer.exe`) and click **Verify / Reinstall** to re-verify every file via SHA-256.
+- **Vulkan Compatibility Mode (Windows):** `wheel.` runs on **Direct3D 12** by default on Windows and automatically falls back to **Vulkan** if D3D12 startup fails. You can also launch **`wheel. (Vulkan Compatibility)`** directly from your Windows Start Menu (`PlayWheel` folder).
+- **macOS Gatekeeper Prompt:** If macOS blocks launching an unsigned playtest `.app` moved manually, run `xattr -cr ~/Applications/wheel.app` in Terminal once.
+- **Startup & Crash Logs:** Engine logs are saved to `%APPDATA%\Godot\app_userdata\wheel.\logs\godot.log` on Windows and `~/Library/Application Support/Godot/app_userdata/wheel./logs/godot.log` on macOS.
+- **Repairing Game Files:** Re-run `wheel_installer.exe` (Windows) or `wheel_macos_installer.command` (macOS) anytime to verify or update your installation via SHA-256.
 - **Intel 13th/14th-Gen `i9-13900K` / `i9-14900K` DX12 Shader Crash:** Ensure your motherboard BIOS is updated (`Intel microcode 0x12B+` with Intel Default Settings) and your NVIDIA/AMD GPU drivers are current.
-- **Third-Party Overlays:** If RivaTuner (RTSS), Overwolf, or Discord Overlay hooks D3D12 startup on your PC, update RTSS or disable the overlay for `wheel.exe`.
