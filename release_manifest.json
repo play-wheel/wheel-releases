@@ -1,29 +1,29 @@
 {
-  "version": "v0.85",
-  "title": "wheel. v0.85 - Drift Control, Session Spots & World Overhaul",
-  "published_utc": "2026-12-01T01:04:13Z",
+  "version": "v0.86",
+  "title": "wheel. v0.86 - Steep Wall-Rides, Climb Mode, Look-Ahead Camera & Upgraded Spray",
+  "published_utc": "2026-12-02T00:48:52Z",
   "installer_url": "https://github.com/play-wheel/wheel-releases/releases/latest/download/wheel_installer.exe",
-  "installer_sha256": "c94f1c5211561ab9477ef4df297e31d94a63f60e09744f7a5aecb662096296b2",
+  "installer_sha256": "31ecf5807c44d45397bd84455ea3a4f05f3158d92217bf6938e044a928d6ec82",
   "installer_bytes": 294912,
   "core_archive": "wheel_win64.zip",
-  "core_archive_sha256": "2b4d89203e814eb9af98d21fccc88de311c27f1ba66f994eb8d42587bce647c0",
-  "core_archive_bytes": 1586925473,
-  "core_pck_sha256": "a6f6a49bab1207bad59fee1d417648338fb3bdc93bcaf565c0ab10777bb3253c",
-  "core_pck_bytes": 333462588,
+  "core_archive_sha256": "86f6971666cec14bea99b5b47e9995ae9ff7a55782f5adc97750e45d8af377b7",
+  "core_archive_bytes": 1587831110,
+  "core_pck_sha256": "d0954dfa80bb7606237bb69922e30062a8193bb74617ac97de254bb1f3e44c59",
+  "core_pck_bytes": 333611996,
   "exe_sha256": "132a65e6bf3beaf8de74a6da654d8ce53bb304df778f518ad5944b98fde38675",
   "exe_bytes": 105588224,
   "chunks": [
     {
-      "name": "wheel_v0_85.part001",
-      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_85.part001",
+      "name": "wheel_v0_86.part001",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_86.part001",
       "bytes": 996147200,
-      "sha256": "2c10ffef979a519935a9575ecece6b4df0f8486c848ebfa967a68e62a8700a2e"
+      "sha256": "5b4c7b891544d178e10194e721b8105c7976e1bdf059bfffdb53d222ce5f4e35"
     },
     {
-      "name": "wheel_v0_85.part002",
-      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_85.part002",
-      "bytes": 590778273,
-      "sha256": "98da19d8240072444dcae6a25d5974fcfc4c06a6119d28d148cc11198f757315"
+      "name": "wheel_v0_86.part002",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_86.part002",
+      "bytes": 591683910,
+      "sha256": "50988157b92eb199742cde63f512a9a1d4b1bbd1d3d16f62341488bd1e2b6272"
     }
   ],
   "map_packs": [],
@@ -31,21 +31,21 @@
   "macos_installer_sha256": "83887223833cf541dbf044dfb5629187dce84480d642633774e919d8eee59496",
   "macos_installer_bytes": 6306,
   "macos_archive": "wheel_macos_universal.zip",
-  "macos_archive_sha256": "e2e38cd74c12c21a19b37470013ca69f6d66fcda8b1a3e97bd86bc9f6c40280d",
-  "macos_archive_bytes": 1614488572,
+  "macos_archive_sha256": "dd56925af052dbd211ddabee0207ee406a3db019991278d83e5120f8777f35be",
+  "macos_archive_bytes": 1615403351,
   "macos_architecture": "universal (arm64 + x86_64)",
   "macos_chunks": [
     {
-      "name": "wheel_macos_v0_85.part001",
-      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_85.part001",
+      "name": "wheel_macos_v0_86.part001",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_86.part001",
       "bytes": 996147200,
-      "sha256": "fd88378bdbd3215a4167b20bc6dd7345ab33941b9c850e0309b4f8372d2a9117"
+      "sha256": "60d11f23386553cff51c40052b2fdede4e266e1b475a6fe3411dfbee46be8be6"
     },
     {
-      "name": "wheel_macos_v0_85.part002",
-      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_85.part002",
-      "bytes": 618341372,
-      "sha256": "c2c7c336f3e17f7a4225f0309d419a227770a103c0388ccb05e41a20cd05b1b9"
+      "name": "wheel_macos_v0_86.part002",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_86.part002",
+      "bytes": 619256151,
+      "sha256": "73ee1e9587369bc549ede8044847ca86e520f4f2469f28ad4ad12185b4573ba6"
     }
   ]
 }
