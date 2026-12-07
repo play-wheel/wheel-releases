@@ -1,15 +1,15 @@
 {
   "version": "v0.89",
   "title": "v0.89 - Bellingham & Yosemite, Replay Film Studio, Sector Sprints & Major Overhaul",
-  "published_utc": "2026-12-07T21:34:43Z",
+  "published_utc": "2026-12-07T23:05:29Z",
   "installer_url": "https://github.com/play-wheel/wheel-releases/releases/latest/download/wheel_installer.exe",
-  "installer_sha256": "42d5ae19f2c5e8721778915b2adb03aa29a2d8c94bd483d9e529b766da13411c",
+  "installer_sha256": "dd8bb52e329c490cf7f00988f273d120aa713bc64feb3c519ef12e38fccaeb7f",
   "installer_bytes": 294912,
   "core_archive": "wheel_win64.zip",
-  "core_archive_sha256": "dcc0b7d0857545530e33b85fb8e5124a0c52994c81f5de5962fe1b94df6530c0",
-  "core_archive_bytes": 2515284032,
-  "core_pck_sha256": "f1ee9c38f68f1851ede5eef3780e2e52a6526d177a71e39e6e4e3147173ab53a",
-  "core_pck_bytes": 399681344,
+  "core_archive_sha256": "03729b5b399c55d0110ee05139c718ec3f1bab939207b8b90ecdd5bf51d955b5",
+  "core_archive_bytes": 2515282606,
+  "core_pck_sha256": "c2dceeed2546e775bfa9fe73c31f0b568f63a91f8f99442270e3576d8058ac75",
+  "core_pck_bytes": 399681472,
   "exe_sha256": "132a65e6bf3beaf8de74a6da654d8ce53bb304df778f518ad5944b98fde38675",
   "exe_bytes": 105588224,
   "chunks": [
@@ -17,19 +17,19 @@
       "name": "wheel_v0_89.part001",
       "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_89.part001",
       "bytes": 996147200,
-      "sha256": "0264fff8cc64dd319a10a15dcbb324bb71bf10ab1eed70d3878863833f230b04"
+      "sha256": "d74c1e131161adb0273b0977a49059e353f119a3dec306a27fde989b962ed261"
     },
     {
       "name": "wheel_v0_89.part002",
       "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_89.part002",
       "bytes": 996147200,
-      "sha256": "0ee3f7ca3a24f8a1a3025572e289fa05821bf09c98181725ee0e53c4bdad3a27"
+      "sha256": "3065013854c51e3e56f3b804d8b4764674eb97b00bffb170f21ee69e6ea8a783"
     },
     {
       "name": "wheel_v0_89.part003",
       "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_89.part003",
-      "bytes": 522989632,
-      "sha256": "24ceefaa53584812a35b6437944dcf8f2d765d7b877996b97c5dcc78b42565d0"
+      "bytes": 522988206,
+      "sha256": "86b65563969beff4817016f91a6c422b9f25cb25e9f9b850ef4adb944ec0aff2"
     }
   ],
   "map_packs": [],
@@ -40,27 +40,27 @@
   "macos_installer_zip_sha256": "0c62344d2d6f9df81d9dcc3b526521fe296777d684a8fbca6789cef1eea3fa6b",
   "macos_installer_zip_bytes": 252333,
   "macos_archive": "wheel_macos_universal.zip",
-  "macos_archive_sha256": "9c1e42de3a7fa301d3cfc1968ad5c25018d97f34b35b5cf0ce37e1843a5bfbe1",
-  "macos_archive_bytes": 2535374065,
+  "macos_archive_sha256": "7b13a90c3ae60a31d96f809bd0f25fa0526ff86f01b3bfc313617a3bdee4bb17",
+  "macos_archive_bytes": 2535372934,
   "macos_architecture": "universal (arm64 + x86_64)",
   "macos_chunks": [
     {
       "name": "wheel_macos_v0_89.part001",
       "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_89.part001",
       "bytes": 996147200,
-      "sha256": "ef78571fa6ee3e414ca47235371b2482d009205b8cfb83ad02c966f18dfca29c"
+      "sha256": "19189e6135cf2490b53f4f602a360e8164a6a4976f9503a1c00b0d58f59a18a4"
     },
     {
       "name": "wheel_macos_v0_89.part002",
       "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_89.part002",
       "bytes": 996147200,
-      "sha256": "614b9eb10cbd89f53e81b1707d700cf079040728223289af7211bcb86c647548"
+      "sha256": "cba9f9893587b25130f6247a973d72635e8b38bf20399c38251e1a255f33c69a"
     },
     {
       "name": "wheel_macos_v0_89.part003",
       "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_89.part003",
-      "bytes": 543079665,
-      "sha256": "b0288b08e6546ed9ced223cca177ce3652d72752a3e425d4c58f0bcf60daa8bc"
+      "bytes": 543078534,
+      "sha256": "fb8bfc633949b582720d77701e68dc2d05c11c5d5f8afc863b5bd83a54df7e24"
     }
   ]
 }
