@@ -1,35 +1,38 @@
 {
-  "version": "v0.94",
-  "title": "wheel. v0.94",
-  "published_utc": "2026-12-25T03:33:09Z",
+  "channel": "alpha_full",
+  "version": "v0.95",
+  "title": "wheel. v0.95",
+  "published_utc": "2026-12-30T17:55:57Z",
+  "store_url": "",
+  "encrypted_pck": false,
   "installer_url": "https://github.com/play-wheel/wheel-releases/releases/latest/download/wheel_installer.exe",
-  "installer_sha256": "800a50644a3ff9e84bf84caed849373faaf9e80fec71b316af93c729fe27457f",
+  "installer_sha256": "17dfa458ef6a74875ed4e2cd4bd009cebc722254a5bf43288b061075644432c6",
   "installer_bytes": 294912,
   "core_archive": "wheel_win64.zip",
-  "core_archive_sha256": "ddc9aa89cb35df858aa72b5d28b610d5b619bb79fe671cd3eb81e1c3646325ae",
-  "core_archive_bytes": 2902091973,
-  "core_pck_sha256": "503e05b6aaf0faba3c27b9d04cad54b26bf33e6238cc64628589c106dbf88135",
-  "core_pck_bytes": 466797500,
+  "core_archive_sha256": "7766102390889ba88a59a8b40108866dbbd687f9271a1df96217e2e4a5d9590f",
+  "core_archive_bytes": 2895037502,
+  "core_pck_sha256": "7b1b7d08ec3e0a052a641e7c1313ac0e20db4d98c8925a155585ea6e1a650d9e",
+  "core_pck_bytes": 546894900,
   "exe_sha256": "d8b5c7bac4e3b8bbe92a4dcf65943fab61548948c61d1012e07e271c8d4e1528",
   "exe_bytes": 104648704,
   "chunks": [
     {
-      "name": "wheel_v0_94.part001",
-      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_94.part001",
+      "name": "wheel_v0_95.part001",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_95.part001",
       "bytes": 996147200,
-      "sha256": "05206ab7f81374804f1ca16876caef8a420905e4c0ee2723e8896bca605331f8"
+      "sha256": "2f73d3bcc1afd6feb7bec3a8048334f0559f245dfcbff8ff3c13581e3cc0eb00"
     },
     {
-      "name": "wheel_v0_94.part002",
-      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_94.part002",
+      "name": "wheel_v0_95.part002",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_95.part002",
       "bytes": 996147200,
-      "sha256": "4753817612f39c55cd050921b2ec7b218926b5683e02c0a79b12be6799328720"
+      "sha256": "0336f1398711d5814ad56e4f3d206a1b65bee7afaff8bc40059cfe54266d829f"
     },
     {
-      "name": "wheel_v0_94.part003",
-      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_94.part003",
-      "bytes": 909797573,
-      "sha256": "60ac043dbb7eca1f3d23409c877e4ef901e345dda104e374cd4dccb169ec560f"
+      "name": "wheel_v0_95.part003",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_v0_95.part003",
+      "bytes": 902743102,
+      "sha256": "e85cdcd1dc399679b1619905bc6d12b967ed65de7f077bd38d8afb10b960a996"
     }
   ],
   "map_packs": [],
@@ -37,30 +40,30 @@
   "macos_installer_sha256": "3d377659b52fa61710f9ac756e2de729ef2cf5a10b88e951480f456b97d7b400",
   "macos_installer_bytes": 21019,
   "macos_installer_zip_url": "https://github.com/play-wheel/wheel-releases/releases/latest/download/wheel_macos_installer.zip",
-  "macos_installer_zip_sha256": "42a660b2cdd27e24ac32d4df8226313de79450945f44b57d7fa4cdfb5cbe974f",
+  "macos_installer_zip_sha256": "ee0b4af28ad79cf51afa56e85913a308d3620a0ed44900d6a29ff29cfefa3fcf",
   "macos_installer_zip_bytes": 252333,
   "macos_archive": "wheel_macos_universal.zip",
-  "macos_archive_sha256": "63745a486f3bd073cbafadd7dfd69f4715e74a46c365954eecb9087571c1d83b",
-  "macos_archive_bytes": 2918007900,
+  "macos_archive_sha256": "0e63238689cc432f84d5843709777c660f4a63464f016bc32a3f3ebfb06e3bb0",
+  "macos_archive_bytes": 2747821497,
   "macos_architecture": "universal (arm64 + x86_64)",
   "macos_chunks": [
     {
-      "name": "wheel_macos_v0_94.part001",
-      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_94.part001",
+      "name": "wheel_macos_v0_95.part001",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_95.part001",
       "bytes": 996147200,
-      "sha256": "f4257a934a44ca30aef12e7778e6b7833d0bd4e9ed10fb6ef9727746f5eea8e2"
+      "sha256": "67aa3db3f62bf4b8b180431c951a8eda312b1b50fae8a6f9083c2d2161c5e8ac"
     },
     {
-      "name": "wheel_macos_v0_94.part002",
-      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_94.part002",
+      "name": "wheel_macos_v0_95.part002",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_95.part002",
       "bytes": 996147200,
-      "sha256": "8d6824d4dad79d3869049390185106911d4c881eb77df773747a52df6d7b151d"
+      "sha256": "336cbb807c316e30732ce9f2d6f806bddc17a0b09c1da7d249744c53029d7bf5"
     },
     {
-      "name": "wheel_macos_v0_94.part003",
-      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_94.part003",
-      "bytes": 925713500,
-      "sha256": "9b7670d150fe24b6fe91c70b36d85974f8c96170de1caeb8601951f7b8a156e1"
+      "name": "wheel_macos_v0_95.part003",
+      "url": "https://github.com/play-wheel/wheel-releases/releases/download/installer-cdn/wheel_macos_v0_95.part003",
+      "bytes": 755527097,
+      "sha256": "fba31c5f59982141d0a340861b85a59e9a8467b9065f6ab53c6adc668df64e63"
     }
   ]
 }
